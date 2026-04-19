@@ -1,1 +1,1 @@
-# authlens
+# AuthLens – Secure Authentication System with Camera Verification
